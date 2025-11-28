@@ -1,0 +1,85 @@
+/* Warna utama biru tua kalem */
+body {
+  background: #f4f6fb;
+}
+.navbar, .footer {
+  background: #1a237e !important;
+}
+.navbar-brand, .navbar-nav .nav-link, .dropdown-menu {
+  color: #fff !important;
+}
+.nav-link.active, .nav-link:hover {
+  color: #90caf9 !important;
+}
+.btn-primary, .btn-outline-primary, .btn-success, .btn-outline-success {
+  background: #1a237e;
+  border-color: #1a237e;
+  color: #fff;
+}
+.btn-primary:hover, .btn-outline-primary:hover,
+.btn-success:hover, .btn-outline-success:hover {
+  background: #3949ab;
+  border-color: #3949ab;
+  color: #fff;
+}
+.sidebar {
+  background: #1a237e;
+  border-radius: 14px;
+  box-shadow: 0 2px 8px rgba(26,35,126,0.07);
+  padding: 2rem 1.2rem;
+  margin-bottom: 2rem;
+}
+.sidebar h5 {
+  font-weight: 700;
+  color: #fff;
+}
+.sidebar ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding-left: 0;
+  margin-bottom: 0;
+}
+.sidebar ul li {
+  list-style: none;
+}
+.sidebar ul li a {
+  display: inline-block;
+  background: #3949ab;
+  border-radius: 20px;
+  padding: 8px 18px;
+  border: 1px solid #c5cae9;
+  color: #fff;
+  text-decoration: none;
+  transition: background 0.2s, color 0.2s;
+  font-weight: 500;
+}
+.sidebar ul li a:hover {
+  background: #90caf9;
+  color: #1a237e;
+  font-weight: 600;
+}
+.card {
+  box-shadow: 0 2px 12px rgba(26,35,126,0.07);
+  border-radius: 14px;
+  border: none;
+  transition: transform 0.15s, box-shadow 0.15s;
+  background: #e3eafc;
+}
+.card-title {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #1a237e;
+}
+a, a:visited {
+  color: #1a237e;
+}
+a:hover {
+  color: #3949ab;
+}
+.footer {
+  color: #fff;
+  border-top: 1px solid #3949ab;
+  font-size: 1rem;
+  letter-spacing: 1px;
+}
